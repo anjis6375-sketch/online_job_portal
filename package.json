@@ -21,6 +21,7 @@
   "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.3.0",
@@ -28,5 +29,16 @@
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.1.1"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anjis6375-sketch/online_job_portal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anjis6375-sketch/online_job_portal/issues"
+  },
+  "homepage": "https://github.com/anjis6375-sketch/online_job_portal#readme"
 }
